@@ -1,0 +1,6 @@
+{
+  "notebook": {"name": "Campus Notebook", "price_inr": 120},
+  "mouse": {"name": "Wireless Mouse", "price_inr": 799},
+  "keyboard": {"name": "Mechanical Keyboard", "price_inr": 2499},
+  "backpack": {"name": "Laptop Backpack", "price_inr": 1499}
+}
